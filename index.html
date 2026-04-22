@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>対中国政策ポジショニングマップ - 各国比較 2026</title>
+    <meta name="description" content="各国の対中国政策を外交努力と軍備の2軸でマッピングした分析チャート">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-content">
+                <h1>対中国政策ポジショニングマップ</h1>
+                <p class="subtitle">各国の外交努力と軍備水準の相関分析 — 2026年4月時点</p>
+            </div>
+            <div class="legend-toggle">
+                <button id="toggleLegend" class="btn-glass">
+                    <span class="icon">📊</span> 凡例
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="chart-wrapper">
+                <div class="axis-label axis-y">
+                    <span>軍備・防衛力強化 →</span>
+                </div>
+                <div class="axis-label axis-x">
+                    <span>← 対立的　　　外交努力・関与度　　　協調的 →</span>
+                </div>
+                <div class="chart-area" id="chartArea">
+                    <canvas id="scatterChart"></canvas>
+                    <!-- Quadrant labels -->
+                    <div class="quadrant-label q1">高軍備・高外交<br><small>ヘッジ戦略</small></div>
+                    <div class="quadrant-label q2">高軍備・低外交<br><small>抑止・対抗</small></div>
+                    <div class="quadrant-label q3">低軍備・低外交<br><small>距離・無関心</small></div>
+                    <div class="quadrant-label q4">低軍備・高外交<br><small>融和・依存</small></div>
+                </div>
+            </div>
+
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <h2>地域別凡例</h2>
+                    <button id="closeSidebar" class="btn-close">✕</button>
+                </div>
+                <div class="legend-groups">
+                    <div class="legend-group">
+                        <h3>🌏 東アジア・太平洋</h3>
+                        <div class="legend-items" id="legendEastAsia"></div>
+                    </div>
+                    <div class="legend-group">
+                        <h3>🇪🇺 欧州主要国</h3>
+                        <div class="legend-items" id="legendEurope"></div>
+                    </div>
+                    <div class="legend-group">
+                        <h3>🌐 その他主要国</h3>
+                        <div class="legend-items" id="legendOther"></div>
+                    </div>
+                    <div class="legend-group">
+                        <h3>🇦🇸 ASEAN主要国</h3>
+                        <div class="legend-items" id="legendAsean"></div>
+                    </div>
+                </div>
+                <div class="notes">
+                    <h3>📝 注記</h3>
+                    <ul>
+                        <li>横軸：対中外交関与度（経済連携、首脳外交、対話チャネルの維持等）</li>
+                        <li>縦軸：対中軍備・防衛力（軍事費増額、同盟強化、装備近代化等）</li>
+                        <li>各国のポジションは2026年4月時点の政策・行動に基づく定性評価</li>
+                        <li>円の大きさはGDPの相対規模を反映</li>
+                    </ul>
+                </div>
+            </aside>
+        </main>
+
+        <div class="tooltip" id="tooltip"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
