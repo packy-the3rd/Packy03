@@ -39,9 +39,9 @@ const countries = [
     {
         id: 'australia', name: '豪州', nameEn: 'Australia', flag: '🇦🇺',
         region: 'eastAsia', regionLabel: '太平洋',
-        x: 3.5, y: 7.8, gdp: 1.7,
+        x: 4.2, y: 6.5, gdp: 1.7,
         color: '#f59e0b',
-        desc: 'AUKUS原潜取得で対中抑止の柱に。アルバニージー政権下で外交関係は一部修復も、安全保障面での警戒は維持。南太平洋での中国影響力拡大に対抗。'
+        desc: 'AUKUS原潜計画は対中抑止の長期戦略だが、実配備は2030年代以降。軍規模は約6万人と限定的。アルバニージー政権下でワイン関税解除等の貿易正常化が進み、外交関係は一定の修復。ただし南太平洋での中国影響力拡大には引き続き警戒。'
     },
     {
         id: 'philippines', name: 'フィリピン', nameEn: 'Philippines', flag: '🇵🇭',
@@ -95,6 +95,13 @@ const countries = [
         x: 2.8, y: 8.2, gdp: 3.5,
         color: '#f97316',
         desc: 'LAC（実効支配線）での軍事対峙が継続。大規模な国境インフラ整備と軍近代化。Quadの中核メンバー。BRICSにも参加し戦略的自律を追求。経済面ではサプライチェーンの脱中国依存を加速。'
+    },
+    {
+        id: 'canada', name: 'カナダ', nameEn: 'Canada', flag: '🇨🇦',
+        region: 'other', regionLabel: 'G7',
+        x: 3.5, y: 2.5, gdp: 2.1,
+        color: '#ef4444',
+        desc: '孟晩舟事件・「二人のマイケル」以降、対中関係は冷却。インド太平洋戦略（2022年）を策定し関与姿勢を打ち出すも、軍事プレゼンスは極めて限定的。防衛費はGDP比約1.4%でNATO目標未達。対中強硬姿勢は政治的に維持しつつも、実行力に課題。'
     },
 
     // --- ASEAN主要国 ---
@@ -404,14 +411,15 @@ function getLabelOffset(id) {
         'japan':       { dx: 40, dy: 0 },
         'taiwan':      { dx: -5, dy: -2 },
         'korea':       { dx: 10, dy: -2 },
-        'australia':   { dx: -40, dy: 0 },
-        'philippines': { dx: 5, dy: -2 },
-        'uk':          { dx: 35, dy: -15 },
+        'australia':   { dx: -5, dy: -2 },
+        'philippines': { dx: 5, dy: -8 },
+        'uk':          { dx: 30, dy: -15 },
         'france':      { dx: 0, dy: -2 },
         'germany':     { dx: -5, dy: -2 },
         'italy':       { dx: -30, dy: -2 },
         'spain':       { dx: 0, dy: -2 },
         'india':       { dx: -40, dy: -5 },
+        'canada':      { dx: 0, dy: -2 },
         'vietnam':     { dx: 5, dy: -2 },
         'indonesia':   { dx: 5, dy: -2 },
         'singapore':   { dx: 15, dy: -2 },
